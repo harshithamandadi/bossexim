@@ -33,7 +33,7 @@ export function generateStaticParams() {
   return groupVerticals.map((vertical) => ({ vertical: vertical.slug }));
 }
 
-export const dynamicParams = false;
+export const dynamicParams = true;
 
 export async function generateMetadata({ params }: VerticalPageProps): Promise<Metadata> {
   const vertical = getGroupVertical((await params).vertical);
