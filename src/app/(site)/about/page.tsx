@@ -2,6 +2,7 @@ import { LocalNav } from "@/components/layout/local-nav";
 import { PageHero } from "@/components/layout/page-hero";
 import { AboutOverview } from "@/components/sections/about/about-overview";
 import { ComplianceTable } from "@/components/sections/about/compliance-table";
+import { CertificateGallery } from "@/components/sections/about/certificate-gallery";
 import { TeamGrid } from "@/components/sections/about/team-grid";
 import { VisionMission } from "@/components/sections/about/vision-mission";
 import { CtaSection } from "@/components/sections/shared/cta-section";
@@ -43,6 +44,7 @@ export default async function AboutPage() {
       <Section id={ids.compliance} tone="mist">
         <SplitLayout aside={<SectionHeader {...compliance.heading} />} stickyAside>
           <ComplianceTable />
+          <CertificateGallery />
           <p className="mt-8 max-w-2xl text-[15px] leading-relaxed text-fg-mute">{compliance.note}</p>
         </SplitLayout>
       </Section>
